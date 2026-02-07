@@ -1,0 +1,30 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 4px;
+    background: lightpink;
+}
+
+/* <---------------------------------------------> */
+/* Header part */
+
+#header {
+    background: lightblue;
+}
+#menu {
+    background-image: url("images/icon/menu-icon.png");
+    height: 50px;
+    width: 50px;
+    background-size: cover;
+}
+
+
+/* <-------------------------------------------> */
+/* Main part */
+#main {
+    background: lightgoldenrodyellow;
+}
